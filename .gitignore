@@ -1,0 +1,10 @@
+# Data
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+bge-small-zh/
